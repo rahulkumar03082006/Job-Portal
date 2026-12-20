@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wghta0,700;1,700& family=Outfit:wght@100..900display=swap");
+
+* {
+  font-family: "Outfit", serif;
+}
