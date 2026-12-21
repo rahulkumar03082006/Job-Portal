@@ -48,7 +48,7 @@ const CreateJobs = () => {
     e.preventDefault()
     try {
       setLoading(true)
-      const response = await axios.post("http://localhost:4000/api/job/post",
+      const response = await axios.post("https://job-portal-k39n.onrender.com/api/job/post",
         {
           ...inputs
         }, {

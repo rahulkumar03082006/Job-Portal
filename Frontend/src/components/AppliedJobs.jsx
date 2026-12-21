@@ -19,7 +19,7 @@ const AppliedJobs = () => {
         const fetchAppliedJobs = async () => {
             try {
                 const res = await axios.get(
-                    "http://localhost:4000/api/application/get",
+                    "https://job-portal-k39n.onrender.com/api/application/get",
                     { withCredentials: true }
                 )
 

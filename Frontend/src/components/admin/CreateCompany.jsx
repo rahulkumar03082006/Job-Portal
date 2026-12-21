@@ -18,7 +18,7 @@ const CreateCompany = () => {
         e.preventDefault()
         try {
             setLoading(true)
-            const response = await axios.post("http://localhost:4000/api/company/register",
+            const response = await axios.post("https://job-portal-k39n.onrender.com/api/company/register",
                 
                 {
                     name

@@ -46,7 +46,7 @@ const Signup = () => {
     }
     try {
       dispatch(setLoading(true))
-      const response = await axios.post("http://localhost:4000/api/user/signup", formData,
+      const response = await axios.post("https://job-portal-k39n.onrender.com/api/user/signup", formData,
         {
           headers: {
             "Content-Type": "multipart/form-data",

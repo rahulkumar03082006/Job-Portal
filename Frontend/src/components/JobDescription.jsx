@@ -18,7 +18,7 @@ const JobDescription = () => {
   useEffect(() => {
     const fetchSingleJob = async () => {
       try {
-        const response = await axios.get(`http://localhost:4000/api/job/get-single/${jobId}`, {
+        const response = await axios.get(`https://job-portal-k39n.onrender.com/api/job/get-single/${jobId}`, {
           withCredentials: true
         });
         if (response.data.success) {
@@ -32,7 +32,7 @@ const JobDescription = () => {
   }, [])
   const handleJobApply = async () => {
     try {
-      const response = await axios.post(`http://localhost:4000/api/application/apply/${jobId}`,
+      const response = await axios.post(`https://job-portal-k39n.onrender.com/api/application/apply/${jobId}`,
         {},
         {
           withCredentials: true

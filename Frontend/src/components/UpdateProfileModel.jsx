@@ -35,7 +35,7 @@ const UpdateProfileModel = ({ isOpen, setIsOpen }) => {
             formData.append("file", inputs.file)
         }
         try {
-            const response = await axios.put("http://localhost:4000/api/user/update", formData, {
+            const response = await axios.put("https://job-portal-k39n.onrender.com/api/user/update", formData, {
                 headers: {
                     "Content-Type": "multipart/form-data",
                 },

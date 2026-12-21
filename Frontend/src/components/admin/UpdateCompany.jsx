@@ -42,7 +42,7 @@ const UpdateCompany = () => {
         }
         try {
             setLoading(true)
-            const response = await axios.put(`http://localhost:4000/api/company/update/${companyId}`, formData,
+            const response = await axios.put(`https://job-portal-k39n.onrender.com/api/company/update/${companyId}`, formData,
                 {
                     headers: {
                         "Content-Type": "multipart/form-data",

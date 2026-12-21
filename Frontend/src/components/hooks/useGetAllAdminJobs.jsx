@@ -8,7 +8,7 @@ const useGetAllAdminJobs = () => {
   useEffect(() => {
     const getAllAdminJobs = async () => {
       try {
-        const response = await axios.get("http://localhost:4000/api/job/get-admin-jobs", {
+        const response = await axios.get("https://job-portal-k39n.onrender.com/api/job/get-admin-jobs", {
           withCredentials: true,
         });
         if (response.data.success) {

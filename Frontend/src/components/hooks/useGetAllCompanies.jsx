@@ -8,7 +8,7 @@ const useGetAllCompanies = () => {
   useEffect(() => {
     const getAllCompanies = async () => {
       try {
-        const response = await axios.get("http://localhost:4000/api/company/companies", {
+        const response = await axios.get("https://job-portal-k39n.onrender.com/api/company/companies", {
           withCredentials: true,
         });
         if (response.data.success) {

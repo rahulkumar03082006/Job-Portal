@@ -8,7 +8,7 @@ const useGetAllJobs = () => {
   useEffect(() => {
     const getAllJobs = async () => {
       try {
-        const response = await axios.get("http://localhost:4000/api/job/get/", {
+        const response = await axios.get("https://job-portal-k39n.onrender.com/api/job/get/", {
           withCredentials: true,
         });
         if (response.data.success) {
