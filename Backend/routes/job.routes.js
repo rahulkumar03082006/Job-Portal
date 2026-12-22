@@ -5,7 +5,7 @@ import { adminJobs , getAllJobs, getSingleJob, postJob } from "../controllers/jo
 const router = express.Router()
 
 router.post("/post", isAuthenticated , postJob) 
-router.get("/get", isAuthenticated , getAllJobs) 
+router.get("/get" , getAllJobs) 
 router.get("/get-single/:id" , isAuthenticated , getSingleJob)
 router.get("/get-admin-jobs" , isAuthenticated , adminJobs  )
 
